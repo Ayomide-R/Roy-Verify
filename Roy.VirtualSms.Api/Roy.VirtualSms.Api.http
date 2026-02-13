@@ -1,0 +1,6 @@
+@Roy.VirtualSms.Api_HostAddress = http://localhost:5191
+
+GET {{Roy.VirtualSms.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

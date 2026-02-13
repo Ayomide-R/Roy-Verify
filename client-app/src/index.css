@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0a0a0a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #050505;
+  color: #fff;
+}
+
+@layer components {
+    .glass-panel {
+        @apply bg-dark-card/60 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl;
+    }
+    
+    .btn-primary {
+        @apply bg-roy-600 hover:bg-roy-500 text-white font-bold py-2 px-4 rounded transition-all duration-300 shadow-[0_0_15px_rgba(2,132,199,0.5)];
+    }
+
+    .input-field {
+        @apply bg-dark-bg/50 border border-white/10 rounded-lg py-2 px-4 text-white focus:outline-none focus:border-roy-500 transition-colors w-full;
+    }
+}
